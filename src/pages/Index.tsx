@@ -2,18 +2,23 @@ import { useEffect } from "react";
 
 const Index = () => {
   useEffect(() => {
-    // Dynamically adjust iframe height based on content
-    const handleMessage = (event: MessageEvent) => {
-      if (event.origin !== "https://form.jotform.com") return;
-      
-      const iframe = document.getElementById("jotform-iframe") as HTMLIFrameElement;
-      if (iframe && event.data.type === "setHeight") {
-        iframe.style.height = event.data.value + "px";
+    // Load JotForm script dynamically
+    const script = document.createElement('script');
+    script.type = 'text/javascript';
+    script.src = 'https://form.jotform.com/jsform/252236925849064';
+    script.async = true;
+    
+    const formContainer = document.getElementById('jotform-container');
+    if (formContainer) {
+      formContainer.appendChild(script);
+    }
+
+    return () => {
+      // Cleanup script if component unmounts
+      if (script.parentNode) {
+        script.parentNode.removeChild(script);
       }
     };
-
-    window.addEventListener("message", handleMessage);
-    return () => window.removeEventListener("message", handleMessage);
   }, []);
 
   return (
@@ -31,17 +36,9 @@ const Index = () => {
 
         {/* Form Container */}
         <div className="max-w-4xl mx-auto">
-          <div className="bg-card/50 backdrop-blur-sm rounded-2xl border border-border/50 p-1 shadow-2xl">
-            <div className="bg-card rounded-xl overflow-hidden">
-              <iframe
-                id="jotform-iframe"
-                title="Contact Form"
-                src="https://form.jotform.com/252236925849064"
-                frameBorder="0"
-                scrolling="no"
-                className="w-full h-[800px] border-0"
-                allow="geolocation; microphone; camera"
-              />
+          <div className="bg-card/50 backdrop-blur-sm rounded-2xl border border-border/50 p-6 shadow-2xl">
+            <div className="bg-card rounded-xl p-4">
+              <div id="jotform-container" className="w-full"></div>
             </div>
           </div>
         </div>
