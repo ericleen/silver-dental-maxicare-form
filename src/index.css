@@ -6,30 +6,30 @@
 
 @layer base {
   :root {
-    --background: 240 5% 6%;
-    --foreground: 0 0% 98%;
+    --background: 210 20% 98%;
+    --foreground: 220 8.9% 46.1%;
 
-    --card: 240 4% 16%;
-    --card-foreground: 0 0% 98%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 8.9% 46.1%;
 
-    --popover: 240 4% 16%;
-    --popover-foreground: 0 0% 98%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 8.9% 46.1%;
 
-    --primary: 263 70% 50%;
-    --primary-foreground: 0 0% 98%;
+    --primary: 210 60% 85%;
+    --primary-foreground: 220 8.9% 46.1%;
 
-    --secondary: 240 4% 16%;
-    --secondary-foreground: 0 0% 98%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 220 8.9% 46.1%;
 
-    --muted: 240 4% 16%;
-    --muted-foreground: 240 5% 65%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215.4 16.3% 46.9%;
 
-    --accent: 263 70% 50%;
-    --accent-foreground: 0 0% 98%;
+    --accent: 200 60% 85%;
+    --accent-foreground: 220 8.9% 46.1%;
 
-    /* Custom gradient for modern look */
-    --gradient-primary: linear-gradient(135deg, hsl(263 70% 50%), hsl(280 70% 60%));
-    --gradient-background: linear-gradient(135deg, hsl(240 5% 6%), hsl(240 4% 9%));
+    /* Custom pastel gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(210 60% 85%), hsl(200 60% 85%));
+    --gradient-background: linear-gradient(135deg, hsl(210 20% 98%), hsl(220 20% 96%));
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;

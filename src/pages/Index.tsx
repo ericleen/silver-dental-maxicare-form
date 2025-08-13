@@ -26,9 +26,6 @@ const Index = () => {
       <div className="container mx-auto px-4 py-8">
         {/* Header */}
         <div className="text-center mb-8">
-          <h1 className="text-4xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent mb-4">
-            Contact Form
-          </h1>
           <p className="text-muted-foreground text-lg">
             Please fill out the form below and we'll get back to you soon.
           </p>
