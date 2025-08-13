@@ -42,7 +42,7 @@ const Index = () => {
 
         {/* Footer */}
         <div className="text-center mt-8 text-muted-foreground">
-          <p className="text-sm">Powered by modern web technologies</p>
+          <p className="text-sm">Powered by GoTalentFlow</p>
         </div>
       </div>
     </div>
